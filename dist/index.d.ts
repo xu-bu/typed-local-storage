@@ -1,3 +1,5 @@
+import { isWeb } from "./consts.js";
+export { isWeb };
 export interface StorageInterface<Schema> {
     setItem<K extends keyof Schema>(key: K, value: Schema[K]): void;
     getItem<K extends keyof Schema>(key: K): Schema[K] | null;

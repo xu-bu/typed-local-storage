@@ -1,5 +1,6 @@
 import TypedLocalStore from "typed-local-store";
 import { isWeb } from "./consts.js";
+export { isWeb };
 // Function with explicit return type
 export function createTypedStorage() {
     if (!isWeb) {
