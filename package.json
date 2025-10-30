@@ -1,0 +1,26 @@
+{
+  "name": "@import_me/typed-local-storage",
+  "version": "1.0.0",
+  "description": "a package to support typed sync method localStorage",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",  
+  "files": ["dist"],
+  "keywords": ["typescript", "storage", "localstorage"],
+  "author": "Carroll",
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest --environment jsdom --globals",
+    "test:ui": "vitest --ui"
+  },
+  "dependencies": {
+    "typed-local-store": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "@vitest/ui": "^4.0.5",
+    "jest-environment-jsdom": "^30.2.0",
+    "jsdom": "^27.0.1",
+    "vitest": "^4.0.5"
+  }
+}
